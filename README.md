@@ -6,6 +6,12 @@
 
 > 가천대학교 「스마트공장 IoT시스템 설계 및 실습1」 4인 팀 프로젝트 (2026-1학기)
 
+**내 역할**
+- AI 비전 카메라(HuskyLens) 연결과 센서 모듈 조립
+- 실험 데이터 수집
+- 연구 배경과 기술 자료 조사
+- 최종 보고서 작성 전반 (연구 배경, 시스템 설계 과정, 실험 결과·성능 분석 정리)
+
 <p align="center">
   <img src="images/wearing_front.png" width="40%">
   <img src="images/wearing_back.png" width="40%">
